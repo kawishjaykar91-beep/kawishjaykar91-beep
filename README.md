@@ -35,3 +35,11 @@ Have an idea or found a bug? Open an issue on any of my repositories.
 <img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building." />
 
 </div>
+
+<br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=110&section=footer" width="100%" alt="footer banner" />
+</p>
+
+<p align="center"><sub>made with &lt;3 by kawish · thanks for stopping by</sub></p>
